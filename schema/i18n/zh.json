@@ -1,0 +1,6 @@
+{
+  "plugin.binarylane-dns.name": "Binary Lane",
+  "plugin.binarylane-dns.description": "通过 Binary Lane 完成 ACME DNS-01 验证。",
+  "plugin.binarylane-dns.access.apiToken": "API 令牌",
+  "plugin.binarylane-dns.config.httpTimeout": "HTTP 超时"
+}

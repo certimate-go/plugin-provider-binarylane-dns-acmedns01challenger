@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "binarylane-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.binarylane-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "plugin.binarylane-dns.name": "Binary Lane",
+  "plugin.binarylane-dns.description": "ACME DNS-01 via Binary Lane.",
+  "plugin.binarylane-dns.access.apiToken": "API token",
+  "plugin.binarylane-dns.config.httpTimeout": "API request timeout in seconds"
+}

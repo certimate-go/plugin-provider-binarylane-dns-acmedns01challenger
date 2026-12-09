@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "binarylane-dns",
+  "access_provider_type": "binarylane-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "binarylane-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.binarylane-dns.name",
+  "description": "ACME DNS-01 via Binary Lane."
+}
